@@ -7,6 +7,8 @@
 **What keys are used to play**
 - left arrow key to move left
 - right arrow key to move right
+- up arrow key to move up
+- down arrow key to move down
 - space bar to shoot
 
 **What vars, constants and functions are needed**
