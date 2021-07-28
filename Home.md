@@ -12,6 +12,9 @@
 - space bar to shoot
 
 **What vars, constants and functions are needed**
+
+**Variables and Constants**
+
 - var playerXpos = num
 - var playerYpos = num
 - const PLAYER_SIZE = num
@@ -34,41 +37,41 @@
 - const UP_KEY = 38;
 - const DOWN_KEY = 40;
 
-Events
+**Events**
 
-- keyPressed
+keyPressed
 //runs keyPressed function
 
-- keyReleased
+keyReleased
 //runs keyReleased function
 
-Functions
+**Functions**
 
-- colorRect
-//draws rectangle to get x position, y position, width, height and colour
+colorRect
+* //draws rectangle to get x position, y position, width, height and colour
 
-- drawImg
-//gets image by stating source, x position, y position, width and height
+drawImg
+* //gets image by stating source, x position, y position, width and height
 
-- mainloop
-//runs 50 times per second and basically runs the game
-//if gameRun == true, then run all functions inside it
-//if gameRun == false, then show username and endgame score 
+mainloop
+* //runs 50 times per second and basically runs the game
+* //if gameRun == true, then run all functions inside it
+* //if gameRun == false, then show username and endgame score 
 
-- keyPressed
-//if evt.keyCode == LEFT_KEY (which basically means if left key is pressed), make leftKeyPress = true
-//if evt.keyCode == RIGHT_KEY(which basically means if right key is pressed), make rightKeyPress = true
-//if evt.keyCode == UP_KEY (which basically means if up key is pressed), make upKeyPress = true
-//if evt.keyCode == DOWN_KEY (which basically means if down key is pressed), make downKeyPress = true
+keyPressed
+* //if evt.keyCode == LEFT_KEY (which basically means if left key is pressed), make leftKeyPress = true
+* //if evt.keyCode == RIGHT_KEY(which basically means if right key is pressed), make rightKeyPress = true
+* //if evt.keyCode == UP_KEY (which basically means if up key is pressed), make upKeyPress = true
+* //if evt.keyCode == DOWN_KEY (which basically means if down key is pressed), make downKeyPress = true
 
-- keyReleased
-//if evt.keyCode == LEFT_KEY (which basically means if left key is pressed), make leftKeyPress = false
-//if evt.keyCode == RIGHT_KEY(which basically means if right key is pressed), make rightKeyPress = false
-//if evt.keyCode == UP_KEY (which basically means if up key is pressed), make upKeyPress = false
-//if evt.keyCode == DOWN_KEY (which basically means if down key is pressed), make downKeyPress = false
+keyReleased
+* //if evt.keyCode == LEFT_KEY (which basically means if left key is pressed), make leftKeyPress = false
+* //if evt.keyCode == RIGHT_KEY(which basically means if right key is pressed), make rightKeyPress = false
+* //if evt.keyCode == UP_KEY (which basically means if up key is pressed), make upKeyPress = false
+* //if evt.keyCode == DOWN_KEY (which basically means if down key is pressed), make downKeyPress = false
 
-- playerMove
-//if leftKeyPress == true, reduce player X position by player X speed
-//if rightKeyPress == true, increase player X position by player X speed
-//if upKeyPress == true, reduce player Y position by player Y speed
-//if downKeyPress == true, increase player Y position by player Y speed
+playerMove
+* //if leftKeyPress == true, reduce player X position by player X speed
+* //if rightKeyPress == true, increase player X position by player X speed
+* //if upKeyPress == true, reduce player Y position by player Y speed
+* //if downKeyPress == true, increase player Y position by player Y speed
