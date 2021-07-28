@@ -71,7 +71,7 @@ keyReleased
 * //if evt.keyCode == DOWN_KEY (which basically means if down key is pressed), make downKeyPress = false
 
 playerMove
-* //if leftKeyPress == true, reduce player X position by player X speed
-* //if rightKeyPress == true, increase player X position by player X speed
-* //if upKeyPress == true, reduce player Y position by player Y speed
-* //if downKeyPress == true, increase player Y position by player Y speed
+* //if leftKeyPress == true and player X position > 0 (to stop the player from going out of the edge of the background), reduce player X position by player X speed
+* //if rightKeyPress == true and player X position < canvas.width - player size (to stop the player from going out of the edge of the background), increase player X position by player X speed
+* //if upKeyPress == true and player Y position > 0 (to stop the player from going out of the edge of the background), reduce player Y position by player Y speed
+* //if downKeyPress == true and player Y position < canvas.height - player size (to stop the player from going out of the edge of the background), increase player Y position by player Y speed
